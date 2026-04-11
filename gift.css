@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Roboto', sans-serif;
-    background: #F0F0F0;
+    /* background: #F0F0F0; */
     overflow-x: hidden;
 }
 
@@ -201,4 +201,72 @@ body {
     transform: rotate(8deg);
     left: 30px;
     bottom: -40px;
+}
+
+/* What they will get section  */
+.what-they-will-get-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 3rem 0;
+}
+
+.what-they-will-get-heading > h2 {
+    font-size:  2.75rem;
+    font-weight: 400;
+}
+
+.what-they-will-get-heading > div {
+    display: flex;
+    gap: 1rem;
+}
+
+.what-they-will-get-heading > div > button {
+    background-color: #9797970d;
+    border-radius: 100px;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    transition: background-color .3s;
+    border: none;
+}
+
+.what-they-will-get-heading > div > button:hover {
+    background-color: #0000000d;
+    border-radius: 100px;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    transition: background-color .3s;
+    border: none;
+}
+
+.what-they-will-get {    
+    display: flex;
+    gap: 1rem;
+    padding: 3rem;
+    overflow-x: scroll;
+}
+
+.what-they-will-get::-webkit-scrollbar {
+    display: none;
+}
+
+.what-they-will-get > div > img {
+    width: 21.25rem;
+    border-radius: 16px;
+    aspect-ratio: 1;
+}
+
+.what-they-will-get > div > h3 {
+    font-size: 1.8rem;
+    font-weight: 440;
+    margin: 1rem 0 .5rem;
+}
+
+.what-they-will-get > div > p {
+    font-size: .9rem;
+    color: rgb(126, 126, 127);
 }
