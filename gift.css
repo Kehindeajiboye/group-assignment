@@ -2,11 +2,11 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    /* transition: .5s ease; */
 }
 
 body {
-    font-family: 'Roboto', sans-serif;
-    /* background: #F0F0F0; */
+    font-family: "NB international";
     overflow-x: hidden;
 }
 
@@ -59,7 +59,7 @@ body {
 
 .navbar-menu a {
     text-decoration: none;
-    font-size: .875rem;
+    font-size: .88rem;
     font-weight: 400;
     color: #fff;
     cursor: pointer;
@@ -82,7 +82,7 @@ body {
 
 .navbar-actions a:nth-of-type(1) {
     text-decoration: none;
-    font-size: .875rem;
+    font-size: .88rem;
     font-weight: 400;
     color: #fff;
     cursor: pointer;
@@ -204,6 +204,10 @@ body {
 }
 
 /* What they will get section  */
+.what-they-will-get-section {
+    padding-bottom: 10rem;
+}
+
 .what-they-will-get-heading {
     display: flex;
     justify-content: space-between;
@@ -258,7 +262,7 @@ body {
 .what-they-will-get {    
     display: flex;
     gap: 1rem;
-    padding: 3rem;
+    padding: 3rem 3rem 2rem;
     overflow-x: scroll;
 }
 
@@ -281,4 +285,23 @@ body {
 .what-they-will-get > div > p {
     font-size: .9rem;
     color: rgb(126, 126, 127);
+}
+
+.what-get-cta {
+    padding: 0 3rem;
+}
+
+.cta-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    font-weight: 400;
+}
+
+.cta-btn img {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-left: 8px;
+    filter: invert(100%);
 }
