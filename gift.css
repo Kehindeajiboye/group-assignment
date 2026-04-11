@@ -221,7 +221,19 @@ body {
     gap: 1rem;
 }
 
-.what-they-will-get-heading > div > button {
+.what-they-will-get-heading > div > button img {
+    background-color: #9797970d;
+    border-radius: 100px;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    transition: background-color .3s;
+    border: none;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.what-they-will-get-heading > div > button  {
     background-color: #9797970d;
     border-radius: 100px;
     justify-content: center;
