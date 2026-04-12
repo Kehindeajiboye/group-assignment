@@ -233,6 +233,24 @@ body {
     bottom: -40px;
 }
 
+/* Collage section  */
+.parallax {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    height: 90vh;
+}
+
+.parallax h2 {
+    font-size: 2.3125rem;
+    width: 50%;
+    text-align: center;
+    line-height: 44px;
+    font-weight: 400;
+}
+
 /* What they will get section  */
 .what-they-will-get-section {
     padding-bottom: 6rem;
