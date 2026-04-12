@@ -9,4 +9,8 @@ videoContainers.forEach((videoContainer) => {
         videoContainer.querySelector('video').pause();
         videoContainer.querySelector(".vc-overlay").style.display = "flex";
     })
+
+    videoContainer.addEventListener("click", () => {
+        videoContainer.querySelector("video").pause();
+    })
 })
