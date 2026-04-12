@@ -151,6 +151,10 @@ body {
     text-decoration: none;
     cursor: pointer;
     margin: 0 0 1rem;
+    display: flex;
+    width: max-content;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-cta-btn:hover {
@@ -205,7 +209,7 @@ body {
 
 /* What they will get section  */
 .what-they-will-get-section {
-    padding-bottom: 10rem;
+    padding-bottom: 6rem;
 }
 
 .what-they-will-get-heading {
@@ -299,9 +303,163 @@ body {
     font-weight: 400;
 }
 
-.cta-btn img {
+.btn-icon {
     width: 1.2rem;
     height: 1.2rem;
     margin-left: 8px;
     filter: invert(100%);
+}
+
+/* Review section  */
+.title-row_badge {
+    grid-column-gap: .25rem;
+    grid-row-gap: .25rem;
+    background-image: linear-gradient(173deg, #f4f4f5, #fff);
+    border-bottom: 1px solid #0000;
+    border-radius: 2rem;
+    flex-flow: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding: .25rem .75rem;
+    font-size: .875rem;
+    display: flex;
+    box-shadow: .5px .5px 1px #00000026;
+    width: max-content;
+    justify-self: center;
+}
+
+.trustpilot a {
+    color: inherit;
+    text-decoration: inherit;
+    font-size: inherit;
+    font-size: 12px;
+}
+
+.text-style-muted {
+    color: #8f8f8f;
+}
+
+.icon_trustpilot-star {
+    max-width: 1rem;
+    margin-left: .25rem;
+}
+
+.review-spotlight {
+    width: 100%;
+    margin: 1.5rem auto 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.review-spotlight h3 {
+    font-size: 37px;
+    font-weight: 400;
+}
+
+.review-spotlight a {
+    font-size: 15px;
+    color: #fff;
+    text-decoration: none;
+    padding: .9rem 1.2rem;
+    border-radius: 10px;
+    background: #000;
+    transition: background .2s ease;
+}
+.review-spotlight a:hover {
+    background: #3e3e3e;
+    transition: background .2s ease;
+}
+
+/* Summary section  */
+.summary-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(180deg, #00000059), url("./assets/images/image-cover-absolute.avif") center / cover;
+    color: #fff;
+    display: flex;
+    padding: 3rem;
+}
+
+.summ-spot {
+    padding: 7rem 7rem 7rem 9rem;
+}
+
+.summ-spot h3 {
+    font-weight: 400;
+    font-size: 59px;
+    line-height: 64px;
+}
+
+.summ-note {
+    padding: 7rem 9rem 7rem 0;
+}
+
+.summ-sub p {
+    line-height: 22px;
+    padding-bottom: 1.5rem;
+    /* width: 30%; */
+}
+
+.gift-benefits-list p {
+    margin-bottom: 1rem;
+}
+.gift-benefits-list a {
+    margin-top: 2rem;
+    padding: 1rem 5rem;
+}
+
+.summary-top-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 64px;
+    width: 100%;
+    background-color: #fff;
+    border-bottom-left-radius: 99px;
+    border-bottom-right-radius: 99px;
+}
+
+.summary-bottom-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 64px;
+    width: 100%;
+    background-color: #fff;
+    border-top-left-radius: 99px;
+    border-top-right-radius: 99px;
+}
+
+/* footer  */
+.footer {
+    width: 100vw;   
+    padding: 2rem 3rem;
+}
+
+.superpower-footer-logo {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 170px;
+}
+
+.masked-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    -webkit-mask-image: url("./assets/logo/sp-logo-black.svg");
+    mask-image: url("./assets/logo/sp-logo-black.svg");
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
 }
