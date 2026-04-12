@@ -10,6 +10,27 @@ body {
     overflow-x: hidden;
 }
 
+.lorikeet-icon {
+    position: fixed;
+    z-index: 99;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+}
+.lorikeet-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 1rem 6px #FC5F2B2b;
+    transition: .2s ease-in-out;
+}
+.lorikeet-icon img {
+    width: 3.5rem;
+    display: flex;
+}
+
 .navbar-container {
     width: 100%;
     position: fixed;
