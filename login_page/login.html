@@ -3,26 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="./login.css">
+    <title>Login</title>
 </head>
 <body>
-    <div>
+    <div class="background_div">
         <div class="img">
             <img src="./images/superpower.jpeg" alt="profile picture" >
         </div>
         <div>
             <h1>Welcome back</h1>
-            <p>Don't have an account? <a href="#">Create an account</a></p>
+            <p>Don't have an account? <a href="#" class="first_anchor">Create an account</a></p>
         </div>
-        <label for="email">Email</label><br>
-        <input type="email" id="email" name="email" placeholder="your mail pls" required>
+        <div class="input_div">
+            <label for="email">Email</label>
+            <input type="email" id="email"name="email" placeholder="Enter a valid mail pls" required>
+
+        </div>
         <div class="button">
-            <button type="submit">Login</button>
+            <button type="submit" class="but">Login</button>
         </div>
-        <a href="#">Sign in with password instead.</a>
+        <a href="#" class="second_anchor">Sign in with password instead.</a>
         <div class="p_div">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            <a href="#" class="third_anchor">Privacy Policy</a>
+            <a href="#" class="third_anchor">Terms of Service</a>
         </div>
     </div>
     
